@@ -1,1 +1,1 @@
-[Imgur](https://i.imgur.com/p9QD8pW.png)
+![Database schema for airBnB clone](https://imgur.com/p9QD8pW)
