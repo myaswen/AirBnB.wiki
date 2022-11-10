@@ -1,22 +1,108 @@
-```JS
+```LUA
 store = {
-  session: {},
-  spots: {
-    allSpots: {
-      [spotId]: {
-        spotData
-      }
+    session: {},
+    posts: {
+        allPosts: [
+            <postId>: {
+                id: <>,
+                userId: <>,
+                title: <>,
+                postType: <>,
+                text: <>,
+                notes: <>
+                Media: [
+                    <mediaId>: {
+                        id: <>,
+                        postId: <>,
+                        mediaType: <>,
+                        mediaUrl: <>
+                    }
+                ],
+                User: {
+                    id: <>,
+                    username: <>,
+                    profileImageUrl: <>,
+                    following: <>
+                }
+            }
+        ],
+        userPosts: [
+            <postId>: {
+                id: <>,
+                userId: <>,
+                title: <>,
+                postType: <>,
+                text: <>,
+                notes: <>
+                Media: [
+                    <mediaId>: {
+                        id: <>,
+                        postId: <>,
+                        mediaType: <>,
+                        mediaUrl: <>
+                    }
+                ]
+            }
+        ]
     },
-    singleSpot: {
-      spotData
+    comments: {
+        posts: {
+            <postId>: {
+                commentId: {
+                    comment: <>,
+                    User: {
+                        id: <>,
+                        username: <>,
+                        profileImageUrl: <>,
+                        following: <>
+                    }
+                }
+            }
+        }
     },
-  },
-  bookings: {
-    user: {
-      [bookingId]: {
-        bookingData
-      }
+    follows: {
+        followers: {
+            <followId>: {
+                id: <>,
+                followerId: <>,
+                userId: <>,
+                User: {
+                    id: <>,
+                    username: <>,
+                    profileImageUrl: <>,
+                    following: <>
+                }
+            }
+        },
+        following: {
+            <followId>: {
+                id: <>,
+                followerId: <>,
+                userId: <>,
+                User: {
+                    id: <>,
+                    username: <>,
+                    profileImageUrl: <>,
+                    following: <>
+                }
+            }
+        }
+    },
+    likes: {
+        posts: {
+            <postId>: {
+                <likeId>: {
+                    id: <>,
+                    userId: <>,
+                    User: {
+                        id: <>,
+                        username: <>,
+                        profileImageUrl: <>,
+                        following: <>
+                    }
+                }
+            }
+        }
     }
-  }
-};
+}
 ```
